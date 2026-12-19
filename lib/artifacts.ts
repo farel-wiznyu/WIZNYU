@@ -18,8 +18,8 @@ export const artifacts: Artifact[] = [
     width: 2000,
     height: 1128,
     alt: "Hutan gelap dengan teks di tengah gambar: 'If this is where I began, why does it feel so strange?'",
-    note: "Personal artwork. Teks di dalam gambar adalah bagian dari karya.",
-    meta: "PERSONAL ARTWORK / [YEAR PENDING]",
+    note: "Sebuah kegundahan, jika ini tempat semuanya bermula, kenapa terasa begitu asing?",
+    meta: "PERSONAL ARTWORK / 2026",
     fullWidth: true,
   },
   {
@@ -28,9 +28,9 @@ export const artifacts: Artifact[] = [
     image: "/images/artifact-burn.webp",
     width: 2000,
     height: 1500,
-    alt: "Api unggun besar di malam hari dengan siluet orang-orang dan kata BURN yang tembus pandang.",
-    note: "Personal artwork. Warna asli dipertahankan.",
-    meta: "PERSONAL ARTWORK / [YEAR PENDING]",
+    alt: "Api dari ogoh ogoh yang besar di malam hari dengan siluet orang-orang dan kata BURN yang tembus pandang.",
+    note: "Api membara saat ogoh ogoh dibakar, menakutkan tapi juga cantik, kan?",
+    meta: "PERSONAL ARTWORK / 2026",
   },
   {
     id: "ART.003",
@@ -39,7 +39,7 @@ export const artifacts: Artifact[] = [
     width: 2000,
     height: 1500,
     alt: "Lanskap hutan hijau terang dengan kata LUSH yang tembus pandang.",
-    note: "Personal artwork. Warna asli dipertahankan.",
-    meta: "PERSONAL ARTWORK / [YEAR PENDING]",
+    note: "Perjalanan kereta api yang indah, pemandangan hijau memenuhi pandangan.",
+    meta: "PERSONAL ARTWORK / 2026",
   },
 ];

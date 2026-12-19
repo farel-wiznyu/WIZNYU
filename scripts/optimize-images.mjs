@@ -61,6 +61,18 @@ await photo(src("closed-up-rk.jpeg"), out(images, "workbench-keyboard-02.webp"),
   quality: 82,
   grayscale: true,
 });
+await photo(src("lid-opened.jpeg"), out(images, "project-smart-garden-open.webp"), 1600, {
+  quality: 84,
+  grayscale: true,
+});
+await photo(src("lid-closed.jpeg"), out(images, "project-smart-garden-closed.webp"), 1200, {
+  quality: 84,
+  grayscale: true,
+});
+await photo(src("progres-messes.jpeg"), out(images, "project-smart-garden-process.webp"), 1600, {
+  quality: 84,
+  grayscale: true,
+});
 await photo(src("smp-heist-graduation moment.jpeg"), out(images, "origin-001-masked.webp"), 1280, {
   quality: 82,
   grayscale: true,

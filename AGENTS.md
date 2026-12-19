@@ -4,8 +4,9 @@
 
 - Implemented Next.js 16 App Router portfolio at the repo root: `app/`,
   `components/`, `lib/`, `public/`, and `scripts/` exist.
-- No git repo, CI, lint, or test suite. Available verification is
-  `npm run typecheck` and `npm run build`; do not invent or claim other suites.
+- Git repo is initialized and pushed to GitHub; there is no CI, lint, or test
+  suite. Available verification is `npm run typecheck` and `npm run build`; do
+  not invent or claim other suites.
 - Do not modify or delete `assets/`, `prd/`, or `prompts/`.
 - The `C:\MAGANG SMKN 10\...` paths inside the PRD point at the owner's
   originals. Use the files in this folder instead.
@@ -43,15 +44,17 @@ npm run images:optimize  # regenerate public derivatives from assets
 
 Do not hide these gaps with invented facts:
 
-- `lib/projects.ts` has no project records; Works renders an intentional pending
-  panel. Add real records only.
+- `lib/projects.ts` has one real record: Smart Garden (2026), a personal IoT
+  prototype with three grayscale photos and no repo/demo link. The third photo
+  documents the workbench during assembly. Works hides the pending panel while
+  records exist; add real records only.
 - `lib/stack.ts` has no operator stack categories; Manifest renders
   `AWAITING INPUT`. The separate `SITE / BUILD` list is factual and can stay.
-- `lib/site.ts` has `email: null` and `socials: []`; Signal renders
-  `AWAITING SIGNAL` until one is filled. The section opens if email or socials
-  are present.
-- The production domain, final bio/positioning, artifact years/medium, and final
-  contact details are still owner-supplied content.
+- `lib/site.ts` has the owner's email plus GitHub and Instagram links; Signal
+  renders the open channel. LinkedIn is not included until a real URL is
+  supplied.
+- The production domain and final bio/positioning copy are still owner-supplied
+  content. Artifact years are set to 2026; medium is not a separate field.
 - Rei's third-party publication rights and the winged icon's source/permission
   still need confirmation before a public launch.
 
@@ -63,6 +66,8 @@ Do not hide these gaps with invented facts:
 - BELONG/BURN/LUSH are personal artwork with baked-in text, not confirmed
   professional projects. Do not present them as case studies or claim a role on
   them.
+- Smart Garden is a personal prototype. Do not claim clients, production use,
+  reliability, or outcomes beyond the documented build.
 - Keep narrative copy calm and direct; avoid turning the archive into a generic
   agency portfolio or overpoetic lore.
 - `theirisk.com` is a rhythm/experience reference only. Do not copy its copy,
@@ -87,6 +92,9 @@ Do not hide these gaps with invented facts:
   1:1 source, with the balaclava in the image itself.
 - The keyboard photos and workspace video are approved for the workbench
   section; use only optimized derivatives.
+- Smart Garden uses grayscale derivatives of `lid-opened.jpeg`,
+  `lid-closed.jpeg`, and `progres-messes.jpeg`. Keep the photos as prototype
+  documentation, not product renders.
 - `winged-icon.jpg` source/permission is unconfirmed. It is used only as a faint
   colophon ornament, never as a logo or brand mark.
 - Originals are heavy (31 MB mp4, several 5–9 MB JPEGs). Regenerate derivatives
@@ -100,6 +108,10 @@ Do not hide these gaps with invented facts:
   `archive-intro`, `site-header`, `workbench-video`, and `signal-clip`.
 - `lib/site.ts`, `projects.ts`, `stack.ts`, `artifacts.ts`, and `personal.ts`
   are the content source. Keep copy/pending states honest there.
+- Project cards use the Manifest-style 7/5 body. The left column distributes
+  specs, summary, process note, and status from top to bottom; the right column
+  holds a 4:3 two-photo pair with extra gallery images as 16:9 process plates
+  below the pair. Process captions live in the left note, not under the image.
 - Design tokens: `#090909` background, `#141414` surface, `#1D1D1D` raised,
   `#ECE9E2` bone, `#A6A39D` ash, `rgba(236,233,226,0.22)` line, and
   `#8C1D18` decorative oxide. Use `#D06B62` (`oxide-bright`) when the accent

@@ -35,10 +35,19 @@ export const site = {
   thirdPartyNote:
     "Rei Ayanami adalah karakter pihak ketiga. File 00R dipakai sebagai artefak personal, bukan branding.",
   siteUrl,
-  // TODO: replace with the owner's real address before launch.
-  email: null as string | null,
-  // TODO: add real profile URLs before launch.
-  socials: [] as { label: string; href: string; handle?: string }[],
+  email: "farelwisnu12345@gmail.com",
+  socials: [
+    {
+      label: "GitHub",
+      href: "https://github.com/farel-wiznyu",
+      handle: "@farel-wiznyu",
+    },
+    {
+      label: "Instagram",
+      href: "https://www.instagram.com/richzzzys/",
+      handle: "@richzzzys",
+    },
+  ] as { label: string; href: string; handle?: string }[],
   chapters: [
     { id: "works", label: "Works", number: "02" },
     { id: "manifest", label: "Manifest", number: "03" },

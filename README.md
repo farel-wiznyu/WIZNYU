@@ -43,11 +43,14 @@ production deploy. Without it, canonical URLs and the sitemap fall back to
 The site intentionally renders visible pending states instead of inventing
 content. Fill these before calling the archive finished:
 
-- `lib/projects.ts` — real project records, roles, years, outcomes, links.
+- `lib/projects.ts` — one real record so far (Smart Garden, 2026); add only real
+  records. It has no repo or demo link.
 - `lib/stack.ts` — the owner's real tools; empty categories render
   `AWAITING INPUT`.
-- `lib/site.ts` — email, social links, final bio/positioning, production URL.
-- `lib/artifacts.ts` — BELONG/BURN/LUSH year and medium if the owner wants them.
+- `lib/site.ts` — final bio/positioning and production URL. Email, GitHub, and
+  Instagram are now filled; add LinkedIn only when a real URL exists.
+- `lib/artifacts.ts` — years are filled; add medium only if the owner wants a
+  separate field.
 - `lib/personal.ts` — origin captions and Rei note revisions.
 
 BELONG/BURN/LUSH are personal artworks, not professional case studies. Do not
@@ -72,6 +75,9 @@ This rewrites the derivatives from the originals and requires Sharp plus the
 - The childhood photo has a pixel-baked redaction over the eyes. The original is
   never copied into `public/`.
 - The SMP photo is grayscale and masked by the balaclava in the image itself.
+- Smart Garden photos are grayscale derivatives of `lid-opened.jpeg`,
+  `lid-closed.jpeg`, and `progres-messes.jpeg`. The last one documents the
+  workbench during assembly; no repo or demo link exists yet.
 - Rei Ayanami is a third-party character, presented as a personal artifact, not
   branding. Rights should be confirmed before public launch.
 - The winged icon is used only as a faint colophon ornament; its source and
